@@ -22,6 +22,7 @@
 
 <p>Durée : {{ c.duree }}</p>
 <p>Places disponibles : {{ c.places }}</p>
+<a [routerLink]="['/cours', c.id]">Voir le détail</a>
 </article>
 } @empty {
 <p class="liste-vide">Aucun cours ne correspond à la recherche.</p>
